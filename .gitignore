@@ -1,0 +1,9 @@
+# Secrets and local state: never commit these
+config.json
+secrets.h
+*.log
+pc_control_log.txt
+
+__pycache__/
+*.pyc
+.venv/

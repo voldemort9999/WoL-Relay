@@ -1,0 +1,10 @@
+{
+  "key": "REPLACE_WITH_64_HEX_CHARACTERS",
+  "ntfy_server": "https://ntfy.sh",
+  "topic": "REPLACE_WITH_A_LONG_RANDOM_COMMAND_TOPIC",
+  "reply_topic": "REPLACE_WITH_A_LONG_RANDOM_REPLY_TOPIC",
+  "token": "",
+  "boards": ["wol-relay.local"],
+  "pc_ip": "192.168.1.50",
+  "udp_port": 50510
+}
